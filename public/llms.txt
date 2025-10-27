@@ -1,0 +1,8 @@
+## Pages
+- [- CRM 4SE](/leads): Gerencie sua lista de leads, adicione novos contatos e importe em massa.
+- [Crie sua Conta - CRM 4SE](/register): Cadastre-se para começar a usar o CRM 4SE.
+- [Dashboard de Métricas - CRM 4SE](/dashboard): Painel de BI com KPIs, performance da equipe e resultados financeiros.
+- [Gerenciar Equipe - CRM 4SE](/users): Adicione, edite e gerencie os membros da sua equipe.
+- [Kanban - CRM 4SE](/kanban): Visualize e gerencie seu pipeline de vendas com o quadro Kanban.
+- [Login - CRM 4SE](/login): Acesse sua conta no CRM 4SE.
+- [Produtos - CRM 4SE](/products): Gerencie seus produtos e serviços.
